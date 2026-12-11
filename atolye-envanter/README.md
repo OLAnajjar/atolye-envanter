@@ -21,7 +21,17 @@ Bu proje, elektronik parçaları ve farklı boyutlardaki vidaları (M2, M3, M4 v
 Projeyi yerel bilgisayarınızda çalıştırmak için:
 
 ```bash
-git clone [https://github.com/KULLANICI_ADIN/atolye-envanter.git](https://github.com/KULLANICI_ADIN/atolye-envanter.git)
+git clone https://github.com/OLAnajjar/atolye-envanter.git
 cd atolye-envanter
 npm install
 npm run dev
+```
+
+## 4. Yapay Zeka Kullanım Süreci
+Geliştirme sürecinde yapay zeka asistanından (Gemini) planlama, veri modeli, React bileşenleri, LocalStorage kaydı ve dokümantasyon aşamalarında yararlanılmıştır.
+
+## 5. Ekran Görüntüsü
+![Uygulama Ekran Görüntüsü](./screenshot.png)
+
+## 6. Canlı Demo
+- Canlı Uygulama Linki: https://atolye-envanter.vercel.app/
