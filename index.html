@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sipariş Detayi</title>
+
+    <style>
+        siparisdetayi{
+            display: block;
+            font-weight: bold;
+            font-size: 20px;
+            float: left;
+        }
+
+        .card {
+            position: relative;
+            padding: 20px;
+            border: 1px solid #ddd;
+        }
+
+        .card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(to right, orange, red);
+        }
+    </style>
+
+
+</head>
+<body>
+    <siparisdetayi class = "card">
+        Sipariş Detayi
+    </siparisdetayi>
+</body>
+</html>
